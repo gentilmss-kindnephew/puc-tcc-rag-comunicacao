@@ -1,0 +1,4 @@
+modo,similaridade,f1_tokens,acerto_doc,acerto_pagina,abstencao_correta,tempo_s
+sem_rag,0.835,0.056,,,0.75,10.29
+fixo,0.87,0.256,0.743,0.457,0.75,12.728
+semantico,0.872,0.306,0.857,0.657,0.75,10.79
